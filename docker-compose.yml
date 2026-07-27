@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: handy-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: handy
+      POSTGRES_PASSWORD: handy
+      POSTGRES_DB: handy
+    ports:
+      - "5433:5432"
+    volumes:
+      - handy_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U handy -d handy"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  handy_pgdata:

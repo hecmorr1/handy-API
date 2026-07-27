@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "fastify-best-practise": {
+      "source": "TheCodePace/fastify-skills",
+      "sourceType": "github",
+      "skillPath": "skills/fastify-best-practise/SKILL.md",
+      "computedHash": "9dc74b28673fa64fe7bf5decf20bca28d0ede2eaa447788bfccffc0a8f0274df"
+    }
+  }
+}
